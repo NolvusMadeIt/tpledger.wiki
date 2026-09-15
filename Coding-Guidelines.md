@@ -1,4 +1,4 @@
-# How to code
+# Coding Guidelines
 
 ## Stack
 

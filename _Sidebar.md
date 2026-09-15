@@ -3,7 +3,7 @@
 - [Home](Home)
 - [Getting started](Getting-Started)
 - [Branching and releases](Branching-and-Releases)
-- [How to code](How-to-Code)
+- [Coding Guidelines](Coding-Guidelines)
 - [Plugin guide](Plugin-Guide)
 - [Plugin API](Plugin-API)
 - [Plugin template](Plugin-Template)
